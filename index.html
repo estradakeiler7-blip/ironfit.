@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iron fit</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="canvas-container animate-fade-in">
+        
+        <header class="top-bar">
+            <div class="corner-logo">
+                <div class="piece p1"></div>
+                <div class="piece p2"></div>
+                <div class="piece p3"></div>
+                <div class="piece p4"></div>
+            </div>
+            <div class="glass-nav">
+                <button class="nav-btn" id="loginBtn" title="perfil / acceso">
+                    <i class="fa-regular fa-user"></i>
+                </button>
+                <button class="buy-btn" id="openShopBtn">
+                    comprar ahora
+                </button>
+                <button class="nav-btn" id="menuBtn" title="menú">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <!-- Productos visibles directamente en el main -->
+            <div class="products-grid" id="productsGrid" aria-hidden="true">
+                <!-- Las tarjetas de producto se muestran aquí cuando el usuario activa 'comprar ahora' -->
+            </div>
+        </main>
+
+        <div class="hero-heading" aria-label="Nombre de la página">IRON FIT</div>
+
+        <nav class="side-menu" id="sideMenu">
+            <ul class="menu-links">
+                <li><a href="#"><i class="fa-solid fa-house"></i> inicio</a></li>
+                <li><a href="#"><i class="fa-solid fa-shirt"></i> productos</a></li>
+                <li><a href="#"><i class="fa-solid fa-bolt"></i> tecnología</a></li>
+                <li><a href="#"><i class="fa-solid fa-envelope"></i> contacto</a></li>
+            </ul>
+        </nav>
+
+        <section class="shop-overlay" id="shopOverlay">
+            <div class="shop-container">
+                <div class="shop-header">
+                    <h2><i class="fa-solid fa-bag-shopping"></i> tienda virtual</h2>
+                    <button class="close-shop" id="closeShopBtn">&times;</button>
+                </div>
+                <div class="shop-grid">
+                    <div class="product-card">
+                        <div class="product-badge">premium</div>
+                        <div class="product-img-placeholder">
+                            <i class="fa-solid fa-shirt"></i>
+                        </div>
+                        <h3>smart sweater v1</h3>
+                        <p>buzo inteligente con carga inalámbrica integrada y diseño optimizado.</p>
+                        <div class="product-footer">
+                            <span class="price">$149.99</span>
+                            <button class="add-to-cart">añadir</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-badge">premium</div>
+                        <div class="product-img-placeholder">
+                            <i class="fa-solid fa-shirt"></i>
+                        </div>
+                        <h3>smart sweater v2</h3>
+                        <p>versión mejorada con tecnología de temperatura adaptativa y control por app.</p>
+                        <div class="product-footer">
+                            <span class="price">$179.99</span>
+                            <button class="add-to-cart">añadir</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-badge">nuevo</div>
+                        <div class="product-img-placeholder">
+                            <i class="fa-solid fa-shoe-prints"></i>
+                        </div>
+                        <h3>smart zapatillas pro</h3>
+                        <p>zapatillas con sensor de pasos, GPS integrado y análisis de rendimiento.</p>
+                        <div class="product-footer">
+                            <span class="price">$199.99</span>
+                            <button class="add-to-cart">añadir</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-badge">oferta</div>
+                        <div class="product-img-placeholder">
+                            <i class="fa-solid fa-watch"></i>
+                        </div>
+                        <h3>smartwatch elite</h3>
+                        <p>reloj inteligente con monitoreo de salud 24/7 y batería de 7 días.</p>
+                        <div class="product-footer">
+                            <span class="price">$249.99</span>
+                            <button class="add-to-cart">añadir</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-badge">premium</div>
+                        <div class="product-img-placeholder">
+                            <i class="fa-solid fa-shirt"></i>
+                        </div>
+                        <h3>athletic tank top</h3>
+                        <p>camiseta deportiva inteligente con regulación térmica y transpirabilidad.</p>
+                        <div class="product-footer">
+                            <span class="price">$89.99</span>
+                            <button class="add-to-cart">añadir</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-badge">nuevo</div>
+                        <div class="product-img-placeholder">
+                            <i class="fa-solid fa-hat-cowboy"></i>
+                        </div>
+                        <h3>smart gorra fitness</h3>
+                        <p>gorra con sensor de frecuencia cardíaca y conexión bluetooth.</p>
+                        <div class="product-footer">
+                            <span class="price">$79.99</span>
+                            <button class="add-to-cart">añadir</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-badge">premium</div>
+                        <div class="product-img-placeholder">
+                            <i class="fa-solid fa-pants"></i>
+                        </div>
+                        <h3>pantalón inteligente</h3>
+                        <p>pantalón deportivo con bolsillos inteligentes y carga inalámbrica integrada.</p>
+                        <div class="product-footer">
+                            <span class="price">$159.99</span>
+                            <button class="add-to-cart">añadir</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-badge">oferta</div>
+                        <div class="product-img-placeholder">
+                            <i class="fa-solid fa-layer-group"></i>
+                        </div>
+                        <h3>pack básico 3 prendas</h3>
+                        <p>combo de 3 prendas inteligentes con descuento especial.</p>
+                        <div class="product-footer">
+                            <span class="price">$349.99</span>
+                            <button class="add-to-cart">añadir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="login-overlay" id="loginOverlay">
+            <div class="login-card">
+                <button class="close-login" id="closeLoginBtn">&times;</button>
+                <h3>iniciar sesión</h3>
+                <form class="login-form" onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="correo electrónico" required>
+                    <input type="password" placeholder="contraseña" required>
+                    <button type="submit" class="login-submit-btn">ingresar</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="ai-assistant-container">
+            <div class="ai-chat-window" id="aiChatWindow">
+                <div class="ai-chat-header">
+                    <span><i class="fa-solid fa-robot"></i> asistente ia</span>
+                    <button id="minimizeChat">&times;</button>
+                </div>
+                <div class="ai-chat-body">
+                    <p class="ai-msg">hola, ¿en qué te puedo colaborar hoy con tu prenda inteligente o tu compra?</p>
+                </div>
+                <div class="ai-chat-footer">
+                    <input type="text" placeholder="escribe tu duda aquí...">
+                    <button><i class="fa-solid fa-paper-plane"></i></button>
+                </div>
+            </div>
+            <button class="ai-toggle-btn" id="aiToggleBtn" title="asistente de ayuda">
+                <i class="fa-solid fa-comment-dots"></i>
+            </button>
+        </div>
+
+    </div>
+
+    <script>
+        const menuBtn = document.getElementById('menuBtn');
+        const sideMenu = document.getElementById('sideMenu');
+
+        const openShopBtn = document.getElementById('openShopBtn');
+        const closeShopBtn = document.getElementById('closeShopBtn');
+        const shopOverlay = document.getElementById('shopOverlay');
+
+        const loginBtn = document.getElementById('loginBtn');
+        const closeLoginBtn = document.getElementById('closeLoginBtn');
+        const loginOverlay = document.getElementById('loginOverlay');
+
+        const aiToggleBtn = document.getElementById('aiToggleBtn');
+        const aiChatWindow = document.getElementById('aiChatWindow');
+        const minimizeChat = document.getElementById('minimizeChat');
+
+        // menú lateral - expandir desde el icono del botón
+        menuBtn.addEventListener('click', (e) => {
+            const buttonRect = menuBtn.getBoundingClientRect();
+            const containerRect = document.querySelector('.canvas-container').getBoundingClientRect();
+            
+            // Calcular posición relativa al contenedor
+            const topPos = buttonRect.bottom - containerRect.top + 8;
+            const rightPos = containerRect.right - buttonRect.right - 24;
+            
+            // Posicionar el menú
+            sideMenu.style.top = topPos + 'px';
+            sideMenu.style.right = rightPos + 'px';
+            
+            // Toggle activo
+            sideMenu.classList.toggle('active');
+        });
+
+        document.addEventListener('click', (event) => {
+            if (!sideMenu.classList.contains('active')) return;
+            if (event.target.closest('#sideMenu') || event.target.closest('#menuBtn')) return;
+            sideMenu.classList.remove('active');
+        });
+
+        // tienda virtual: mostrar productos directamente en el main (no abrir overlay)
+        const productsGrid = document.getElementById('productsGrid');
+        const shopGrid = document.querySelector('.shop-grid');
+
+        // mover contenido del shop-overlay a productsGrid (si existe)
+        if (shopGrid && productsGrid) {
+            productsGrid.innerHTML = shopGrid.innerHTML;
+            shopGrid.innerHTML = '';
+            // preparar animación stagger
+            productsGrid.querySelectorAll('.product-card').forEach((el, i) => {
+                el.style.animationDelay = (i * 70) + 'ms';
+            });
+        }
+
+        // toggle de mostrar productos y conversión del botón a carrito
+        openShopBtn.addEventListener('click', () => {
+            const container = document.querySelector('.canvas-container');
+            // Asegurar que el nav siempre esté al frente
+            document.querySelector('.glass-nav').style.zIndex = "100";
+            
+            const isActive = container.classList.toggle('shop-active');
+            productsGrid.classList.toggle('active', isActive);
+            
+            const aiContainer = document.querySelector('.ai-assistant-container');
+            if (isActive) {
+                openShopBtn.classList.add('cart-active');
+                openShopBtn.innerHTML = '<i class="fa-solid fa-cart-shopping"></i>';
+                productsGrid.setAttribute('aria-hidden', 'false');
+                if (aiContainer) aiContainer.style.zIndex = "210";
+            } else {
+                openShopBtn.classList.remove('cart-active');
+                openShopBtn.textContent = 'comprar ahora';
+                productsGrid.setAttribute('aria-hidden', 'true');
+            }
+        });
+        // cerrar overlay ya no es necesario, pero si existe botón lo ocultamos
+        if (closeShopBtn) closeShopBtn.style.display = 'none';
+
+        // login
+        loginBtn.addEventListener('click', () => loginOverlay.classList.add('active'));
+        closeLoginBtn.addEventListener('click', () => loginOverlay.classList.remove('active'));
+
+        // chat bot ia
+        aiToggleBtn.addEventListener('click', () => aiChatWindow.classList.toggle('active'));
+        minimizeChat.addEventListener('click', () => aiChatWindow.classList.remove('active'));
+    </script>
+    <script>
+        // ripple effect for buttons
+        document.addEventListener('click', function(e){
+            const btn = e.target.closest('button');
+            if (!btn) return;
+            // create ripple
+            const rect = btn.getBoundingClientRect();
+            const ripple = document.createElement('span');
+            ripple.className = 'ripple';
+            const size = Math.max(rect.width, rect.height);
+            ripple.style.width = ripple.style.height = size + 'px';
+            // position centered at click
+            ripple.style.left = (e.clientX - rect.left - size/2) + 'px';
+            ripple.style.top = (e.clientY - rect.top - size/2) + 'px';
+            // color tweak for dark/light backgrounds
+            ripple.style.background = getComputedStyle(btn).backgroundColor.includes('rgb') ? 'rgba(255,255,255,0.45)' : 'rgba(255,255,255,0.45)';
+            btn.appendChild(ripple);
+            setTimeout(() => { ripple.remove(); }, 650);
+        });
+    </script>
+</body>
+</html>
